@@ -42,7 +42,6 @@ class _MyHomePageState extends State<MyHomePage> {
   void calculate(){
     foot = double.tryParse(_footcontorler.text) ?? 0;
 
-    print("width = $foot ");
 
     setState(() {
       answer=foot *M;
