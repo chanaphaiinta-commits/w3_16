@@ -127,14 +127,14 @@ class _MyHomePageState extends State<MyHomePage> {
 
               ),
               Image.network(
-                "https://static.cargurus.com/images/forsale/2026/05/05/16/31/1997_ford_f-350-pic-3184061827596825286-1024x768.jpeg",
+                "https://www.topgear.com/sites/default/files/images/news-article/2019/10/55e4cc084a44ee16cc754241a593ddc9/deberti-design-ford-f450-super-duty-platinum.jpg?w=1280&h=720",
                 width: 137,
                 height: 137,
                 fit: BoxFit.cover,
 
               ),
               Image.network(
-                "https://i.pinimg.com/736x/78/36/c0/7836c0b12a5b12fe83ed7ab44163b0e4.jpg",
+                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFeTtNbMl5TjGfNrVHCGuSfqyOtcUyJ2-cXE0td4O6HWze9bMSsUK9LrJL&s=10",
 
 
                 width: 137,
